@@ -1,0 +1,136 @@
+/* ==========================================================================
+   Design Tokens — Dark (Default) & Light Themes
+   ========================================================================== */
+
+:root,
+[data-theme='dark'] {
+  /* Core Surfaces */
+  --bg-primary: #070913;
+  --bg-secondary: #0c1020;
+  --bg-tertiary: #12182b;
+  --bg-glass: rgba(15, 21, 40, 0.68);
+  --bg-glass-strong: rgba(12, 17, 34, 0.88);
+  --bg-card-hover: rgba(24, 33, 62, 0.8);
+
+  /* Text Hierarchy */
+  --text-primary: #f1f5f9;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(148, 163, 184, 0.12);
+  --border-default: rgba(148, 163, 184, 0.2);
+  --border-glow: rgba(56, 189, 248, 0.42);
+
+  /* Brand & Gradients */
+  --accent-cyan: #38bdf8;
+  --accent-indigo: #818cf8;
+  --accent-purple: #c084fc;
+  --accent-emerald: #2dd4bf;
+  --accent-amber: #fbbf24;
+  --accent-rose: #fb7185;
+
+  --gradient-primary: linear-gradient(135deg, #38bdf8 0%, #818cf8 52%, #c084fc 100%);
+  --gradient-subtle: linear-gradient(
+    135deg,
+    rgba(56, 189, 248, 0.12) 0%,
+    rgba(129, 140, 248, 0.12) 50%,
+    rgba(192, 132, 252, 0.12) 100%
+  );
+  --gradient-border: linear-gradient(
+    135deg,
+    rgba(56, 189, 248, 0.45),
+    rgba(129, 140, 248, 0.25),
+    rgba(192, 132, 252, 0.45)
+  );
+
+  /* Shadows & Glows */
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 24px 60px rgba(0, 0, 0, 0.6);
+  --shadow-glow: 0 0 36px rgba(56, 189, 248, 0.18);
+
+  /* Grid overlay */
+  --grid-line: rgba(148, 163, 184, 0.045);
+
+  /* Code / Terminal surface */
+  --code-bg: #050811;
+  --code-border: rgba(148, 163, 184, 0.16);
+}
+
+[data-theme='light'] {
+  /* Core Surfaces */
+  --bg-primary: #f8fafc;
+  --bg-secondary: #f1f5f9;
+  --bg-tertiary: #e2e8f0;
+  --bg-glass: rgba(255, 255, 255, 0.78);
+  --bg-glass-strong: rgba(255, 255, 255, 0.94);
+  --bg-card-hover: rgba(255, 255, 255, 0.98);
+
+  /* Text Hierarchy */
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-default: rgba(15, 23, 42, 0.14);
+  --border-glow: rgba(37, 99, 235, 0.4);
+
+  /* Brand & Gradients */
+  --accent-cyan: #0284c7;
+  --accent-indigo: #4f46e5;
+  --accent-purple: #7c3aed;
+  --accent-emerald: #0d9488;
+  --accent-amber: #d97706;
+  --accent-rose: #e11d48;
+
+  --gradient-primary: linear-gradient(135deg, #0284c7 0%, #4f46e5 52%, #7c3aed 100%);
+  --gradient-subtle: linear-gradient(
+    135deg,
+    rgba(2, 132, 199, 0.08) 0%,
+    rgba(79, 70, 229, 0.08) 50%,
+    rgba(124, 58, 237, 0.08) 100%
+  );
+  --gradient-border: linear-gradient(
+    135deg,
+    rgba(2, 132, 199, 0.35),
+    rgba(79, 70, 229, 0.25),
+    rgba(124, 58, 237, 0.35)
+  );
+
+  /* Shadows & Glows */
+  --shadow-sm: 0 4px 16px rgba(15, 23, 42, 0.06);
+  --shadow-md: 0 12px 32px rgba(15, 23, 42, 0.09);
+  --shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.14);
+  --shadow-glow: 0 0 32px rgba(79, 70, 229, 0.12);
+
+  /* Grid overlay */
+  --grid-line: rgba(15, 23, 42, 0.04);
+
+  /* Code / Terminal surface */
+  --code-bg: #0f172a;
+  --code-border: rgba(15, 23, 42, 0.2);
+}
+
+:root {
+  /* Typography */
+  --font-display: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Spacing & Layout */
+  --nav-height: 76px;
+  --container-max: 1180px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+  --transition-slow: 450ms var(--ease-out);
+}
